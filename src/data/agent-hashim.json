@@ -1,0 +1,71 @@
+{
+  "id": "agent-hashim",
+  "name": "Agent Hashim",
+  "language": "en",
+  "birthday": "2026-11-30",
+  "theme": {
+    "name": "orange-dark",
+    "background": "#141414",
+    "surface": "#242424",
+    "primary": "#FF8C00",
+    "secondary": "#FFB347",
+    "accent": "#FFE4C4",
+    "text": "#FFFFFF",
+    "muted": "#A3A3A3",
+    "border": "#49301E"
+  },
+  "navigation": {
+    "back": "Back",
+    "next": "Continue",
+    "start": "Open your gift",
+    "restart": "Start again",
+    "step": "Step"
+  },
+  "stages": [
+    {
+      "id": "welcome",
+      "title": "A Special Delivery From Beloved Bestie",
+      "enabled": true
+    },
+    {
+      "id": "level-up",
+      "title": "Level Up!",
+      "enabled": true
+    },
+    {
+      "id": "timeline",
+      "title": "How It Started? How It's Gone?",
+      "enabled": true
+    },
+    {
+      "id": "achievements",
+      "title": "Achievements With Bestie",
+      "enabled": true
+    },
+    {
+      "id": "gallery",
+      "title": "Gallery Worth A Treasure",
+      "enabled": true
+    },
+    {
+      "id": "loot-box",
+      "title": "Birthday Rewards",
+      "enabled": true
+    },
+    {
+      "id": "make-a-wish",
+      "title": "Make a Wish",
+      "enabled": true
+    },
+    {
+      "id": "letter",
+      "title": "A Letter for My Beloved Bestie",
+      "enabled": true
+    },
+    {
+      "id": "complete",
+      "title": "Quest Complete!",
+      "enabled": true
+    }
+  ]
+}

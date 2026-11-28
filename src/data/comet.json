@@ -1,0 +1,71 @@
+{
+  "id": "comet",
+  "name": "Comet",
+  "language": "tr",
+  "birthday": "2026-12-02",
+  "theme": {
+    "name": "lavender-light",
+    "background": "#EAE8FF",
+    "surface": "#F8F7FF",
+    "primary": "#7563BF",
+    "secondary": "#B8B5F5",
+    "accent": "#C8D8FF",
+    "text": "#30284F",
+    "muted": "#776E9E",
+    "border": "#C5BEEB"
+  },
+  "navigation": {
+    "back": "Geri",
+    "next": "Devam et",
+    "start": "Hediyeni aç",
+    "restart": "Yeniden başlat",
+    "step": "Aşama"
+  },
+  "stages": [
+    {
+      "id": "welcome",
+      "title": "Sana Tatlı Bir Sürpriz",
+      "enabled": true
+    },
+    {
+      "id": "level-up",
+      "title": "Seviye Atladın!",
+      "enabled": true
+    },
+    {
+      "id": "timeline",
+      "title": "Neler Yaşadık?",
+      "enabled": true
+    },
+    {
+      "id": "achievements",
+      "title": "Başarımlar",
+      "enabled": true
+    },
+    {
+      "id": "gallery",
+      "title": "Hatıra Galerisi",
+      "enabled": true
+    },
+    {
+      "id": "loot-box",
+      "title": "Doğum Günü Ödülleri",
+      "enabled": true
+    },
+    {
+      "id": "make-a-wish",
+      "title": "Bir Dilek Tut",
+      "enabled": true
+    },
+    {
+      "id": "letter",
+      "title": "Kerem Abinden Bir Mektup",
+      "enabled": true
+    },
+    {
+      "id": "complete",
+      "title": "Görev Tamamlandı!",
+      "enabled": true
+    }
+  ]
+}
