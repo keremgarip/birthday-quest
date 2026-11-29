@@ -12,7 +12,9 @@
     "accent": "#C8D8FF",
     "text": "#30284F",
     "muted": "#776E9E",
-    "border": "#C5BEEB"
+    "border": "#C5BEEB",
+    "buttonText": "#FFFFFF",
+    "glow": "#A78BFA"
   },
   "navigation": {
     "back": "Geri",

@@ -1,69 +1,106 @@
-import { useParams } from "react-router-dom"
-import { Gift } from "lucide-react"
-import { getBirthdayData } from "../utils/getBirthdayData"
-import NotFound from "./NotFound"
+import { useEffect } from 'react'
+import { useParams } from 'react-router-dom'
 
-function BirthdayQuest() {
-    const { personId } = useParams()
+import {
+  AnimatePresence,
+  motion,
+  useReducedMotion,
+} from 'motion/react'
 
-    const data = getBirthdayData(personId)
+import { getBirthdayData } from '../utils/getBirthdayData'
+import { useQuest } from '../hooks/useQuest'
 
-    if (!data) {
-        return <NotFound />
-    }
+import QuestLayout from '../components/common/QuestLayout'
+import StageRenderer from '../components/stages/StageRenderer'
 
-    const { language, theme, stages } = data
+import NotFound from './NotFound'
 
-    const activeStages = stages.filter(stage => stage.enabled)
+function QuestExperience({ data }) {
+  const quest = useQuest(data.stages)
+  const reduceMotion = useReducedMotion()
 
-    return (
-        <main className="min-h-dvh flex flex-col items-center justify-center gap-6 px-6 text-center"
-            style={{
-                backgroundColor: theme.background,
-                color: theme.text,
-            }}
+  useEffect(() => {
+    document.documentElement.lang = data.language
+  }, [data.language])
+
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'instant',
+    })
+  }, [quest.currentIndex, quest.attempt])
+
+  if (!quest.currentStage) {
+    return <NotFound />
+  }
+
+  return (
+    <QuestLayout data={data} quest={quest}>
+
+      <AnimatePresence mode="wait">
+
+        <motion.div
+          key={`${quest.attempt}-${quest.currentStage.id}`}
+
+          initial={
+            reduceMotion
+              ? false
+              : {
+                  opacity: 0,
+                  y: 16,
+                  scale: 0.98,
+                }
+          }
+
+          animate={{
+            opacity: 1,
+            y: 0,
+            scale: 1,
+          }}
+
+          exit={
+            reduceMotion
+              ? { opacity: 1 }
+              : {
+                  opacity: 0,
+                  y: -12,
+                  scale: 0.98,
+                }
+          }
+
+          transition={{
+            duration: reduceMotion ? 0 : 0.25,
+            ease: 'easeInOut',
+          }}
         >
 
-            <Gift
-                size={80}
-                strokeWidth={1.5}
-                style={{color: theme.primary}}
-            />
+          <StageRenderer
+            stage={quest.currentStage}
+            data={data}
+          />
 
-            <h1 className="text-4xl md:text-5xl font-bold" style={{color: theme.primary}}>
-                Doğum Günü Görevi Şeysi
-            </h1>
+        </motion.div>
 
-            <h2 className="text-2xl font-semibold">
-                {language === 'en'
-                  ? `Welcome, my beloved bestie!`
-                  : 'Hoş geldin!'
-                }
-            </h2>
+      </AnimatePresence>
 
-            <p style={{color: theme.muted}}>
-                {language === 'en'
-                  ? 'Your birthday adventure awaits you.'
-                  : 'Doğum günü maceran seni bekliyor.'
-                }
-            </p>
+    </QuestLayout>
+  )
+}
 
-            <div className="rounded-2xl border px-6 py-4" style={{backgroundColor: theme.surface, borderColor: theme.border}}>
+function BirthdayQuest() {
+  const { personId } = useParams()
+  const data = getBirthdayData(personId)
 
-                <p className="text-sm" style={{color: theme.muted}}>
-                    {language === 'en'
-                    ? 'Available stages'
-                    : 'Mevcut bölümler'
-                    }
-                </p>
+  if (!data) {
+    return <NotFound />
+  }
 
-                <p className="text-3xl font-bold mt-2" style={{color: theme.primary}}>
-                    {activeStages.length}
-                </p>
-            </div>
-
-        </main>
-    )
+  return (
+    <QuestExperience
+      key={personId}
+      data={data}
+    />
+  )
 }
 
 export default BirthdayQuest

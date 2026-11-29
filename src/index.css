@@ -1,1 +1,73 @@
+@import "@fontsource-variable/outfit";
+@import "@fontsource-variable/nunito";
 @import "tailwindcss";
+
+@theme inline {
+  --font-heading: "Outfit Variable", sans-serif;
+  --font-body: "Nunito Variable", sans-serif;
+
+  --color-quest-bg: var(--quest-bg);
+  --color-quest-surface: var(--quest-surface);
+  --color-quest-primary: var(--quest-primary);
+  --color-quest-secondary: var(--quest-secondary);
+  --color-quest-accent: var(--quest-accent);
+  --color-quest-text: var(--quest-text);
+  --color-quest-muted: var(--quest-muted);
+  --color-quest-border: var(--quest-border);
+  --color-quest-button-text: var(--quest-button-text);
+  --color-quest-glow: var(--quest-glow);
+}
+
+:root {
+  font-family: "Nunito Variable", sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit Variable", sans-serif;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--quest-primary, #ff8c00);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--quest-primary, #ff8c00);
+  color: var(--quest-button-text, #141414);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
