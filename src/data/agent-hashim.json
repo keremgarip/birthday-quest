@@ -107,12 +107,90 @@
     {
       "id": "achievements",
       "title": "Achievements With Bestie",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Few achievements unlocked over the years with beloved bestie.",
+        "unlockedLabel": "Achievements unlocked",
+        "rarityLabels": {
+          "rare": "Rare",
+          "epic": "Epic",
+          "mythic": "Mythic",
+          "legendary": "Legendary"
+        },
+        "items": [
+          {
+            "title": "Certified Bestie",
+            "description": "A permanent bestie title dedicated for us.",
+            "icon": "friendship",
+            "rarity": "legendary"
+          },
+          {
+            "title": "OG Mutual",
+            "description": "Part of Twitter since 2020.",
+            "icon": "twitter",
+            "rarity": "mythic"
+          },
+          {
+            "title": "Discord Veterans",
+            "description": "One pin request changed the course of our friendship.",
+            "icon": "discord",
+            "rarity": "mythic"
+          },
+          {
+            "title": "Matching Duo",
+            "description": "Matching profiles, unmatched vibes.",
+            "icon": "duo",
+            "rarity": "epic"
+          },
+          {
+            "title": "Prestige 2 Milestone",
+            "description": "A memorable Brawl Stars achievement featuring Starr Nova.",
+            "icon": "trophy",
+            "rarity": "mythic"
+          },
+          {
+            "title": "Rookie Assassin",
+            "description": "Hitman adventure unlocked in 2025.",
+            "icon": "swords",
+            "rarity": "rare"
+          }
+        ]
+      }
     },
     {
       "id": "gallery",
       "title": "Gallery Worth A Treasure",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Some moments are unforgettable that deserve a tiny gallery.",
+        "emptyMessage": "More memories awaits to be added.",
+        "items": [
+          {
+            "title": "Matching Profiles",
+            "date": "2023",
+            "description": "Matching profiles with our signature skins, literal best moments ever.",
+            "image": "/assets/agent-hashim/matching.png"
+          },
+          {
+            "title":"Birthday Surprise Caught Off-Guard",
+            "date": "2023",
+            "description": "A day of misery and awkwardness, replaced it with huge warmth and wholesomeness.",
+            "image": "/assets/agent-hashim/agenthashim_birthday.png"
+          },
+          {
+            "title": "New Assassin On The Block",
+            "date": "2025",
+            "description": "Hitman adventure began, continued, then halted (at least for now).",
+            "image":"/assets/agent-hashim/hitman-woa.jpeg"
+          },
+          {
+            "title": "The Very First Prestige 2",
+            "date": "2026",
+            "description": "The day I became a certified starr protector with your accompany.",
+            "image": "/assets/agent-hashim/prestige2.jpeg"
+          }
+        ]
+      }
     },
     {
       "id": "loot-box",

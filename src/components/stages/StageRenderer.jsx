@@ -15,11 +15,15 @@ import Card from '../common/Card'
 import Welcome from './Welcome'
 import LevelUp from './LevelUp'
 import Timeline from './Timeline'
+import Achievements from './Achievements'
+import MemoryGallery from './MemoryGallery'
 
 const stageComponents = {
   welcome: Welcome,
   'level-up': LevelUp,
   timeline: Timeline,
+  achievements: Achievements,
+  gallery: MemoryGallery,
 }
 
 const stageIcons = {

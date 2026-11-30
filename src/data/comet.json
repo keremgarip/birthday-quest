@@ -72,9 +72,9 @@
             "icon": "trophy"
           },
           {
-            "year": "2022 ve 2024",
+            "year": "2022, 2023 ve 2025",
             "title": "Beni Beklemeyen Bir Sürpriz",
-            "description": "Tarafından gelen ve sonuna kadar sakladığım, iki doğum günü çizimi. :D",
+            "description": "Tarafından gelen ve sonuna kadar sakladığım, üç doğum günü çizimi. :D",
             "icon": "art"
           },
           {
@@ -95,12 +95,90 @@
     {
       "id": "achievements",
       "title": "Başarımlar",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Yıllar içerisinde açılan özel başarılar.",
+        "unlockedLabel": "Başarı açıldı",
+        "rarityLabels": {
+          "rare": "Ender",
+          "epic": "Destansı",
+          "mythic": "Gizemli",
+          "legendary": "Efsanevi"
+        },
+        "items": [
+          {
+            "title": "Twitter Emektarı",
+            "description": "2021'den beri aynı yerde. :)",
+            "icon": "twitter",
+            "rarity": "epic"
+          },
+          {
+            "title": "Çifte Brawlies",
+            "description": "Üst üste iki kez gelen bir TÜRK'ten büyük başarı.",
+            "icon": "trophy",
+            "rarity": "legendary"
+          },
+          {
+            "title": "Milli Gurur",
+            "description": "Brawl Stars topluluğundaki gurur veren başarılar.",
+            "icon": "flag",
+            "rarity": "legendary"
+          },
+          {
+            "title": "Sürpriz Sanatçı",
+            "description": "Unutulmayan doğum günü çizimlerin.",
+            "icon": "art",
+            "rarity": "mythic"
+          },
+          {
+            "title": "Challengers Buluşması",
+            "description": "Sanaldan gerçek dünyaya bir adım.",
+            "icon": "duo",
+            "rarity": "epic"
+          },
+          {
+            "title": "Doğum Günü Özel",
+            "description": "Yılda yalnızca bir kez açılabilir.",
+            "icon": "cake",
+            "rarity": "rare"
+          }
+        ]
+      }
     },
     {
       "id": "gallery",
       "title": "Hatıra Galerisi",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Bazı anılar kendilerine özel bir galeriyi hak ediyor.",
+        "emptyMessage": "Darısı bu koleksiyona yeni anılar eklemek. :)",
+        "items": [
+          {
+            "title": "Brawlies Başarın",
+            "date": "2021-2022",
+            "description": "Unutulmayacak iki büyük başarı. Defalarca izah etmiş olabilirim ama bu başarı öyle bir başarı. Başkasının başaramadığı bir başarı.",
+            "image": "/assets/comet/brawlieswin-again.jpeg"
+          },
+          {
+            "title": "İlk Doğum Günü Çizimi",
+            "date": "2022",
+            "description": "Bana yaptığın ilk doğum günü çizimi. O zamanlar topluluk beni Jessie main olarak biliyordu, vay be.",
+            "image": "/assets/comet/birthdaygift-2022.JPG"
+          }, 
+          {
+            "title": "Bir Güzel Sürpriz Daha",
+            "date": "2025",
+            "description": "Son dakika sürprizi olarak gelen bir çizim, hem de Hashim ile imza kostüm olarak izah ettiğimiz bir kostüm. Bir doğum günü bu kadar güzel bitemezdi açıkçası.",
+            "image": "/assets/comet/birthdaygift-2025.jpeg"
+          },
+          {
+            "title": "Bu Sefer Sıra Bende",
+            "date": "2026",
+            "description": "O kadar doğum günü sürprizinden sonra, bu sefer küçük bir jest de benden, neden olmasın. :D",
+            "image": "/assets/comet/sirabende.png"
+          }
+        ]
+      }
     },
     {
       "id": "loot-box",
