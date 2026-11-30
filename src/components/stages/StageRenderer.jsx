@@ -12,6 +12,16 @@ import {
 
 import Card from '../common/Card'
 
+import Welcome from './Welcome'
+import LevelUp from './LevelUp'
+import Timeline from './Timeline'
+
+const stageComponents = {
+  welcome: Welcome,
+  'level-up': LevelUp,
+  timeline: Timeline,
+}
+
 const stageIcons = {
   welcome: Gift,
   'level-up': Star,
@@ -25,8 +35,15 @@ const stageIcons = {
 }
 
 function StageRenderer({ stage, data }) {
-  const StageIcon = stageIcons[stage.id] ?? Gift
+  const StageComponent = stageComponents[stage.id]
 
+  if(StageComponent) {
+    return (
+      <StageComponent stage={stage} data={data}/>
+    )
+  }
+
+  const StageIcon = stageIcons[stage.id] ?? Gift
   const isEnglish = data.language === 'en'
 
   return (

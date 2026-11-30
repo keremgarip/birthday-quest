@@ -27,17 +27,82 @@
     {
       "id": "welcome",
       "title": "A Special Delivery From Beloved Bestie",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "A birthday surprise",
+        "heading": "Happy Birthday, Bestie!",
+        "description": "A little surprise (maybe not), made especially for my beloved bestie.",
+        "hint": "Some gifts are delivered, but this was developed.",
+        "dateLabel": "30 November 2026"
+      }
     },
     {
       "id": "level-up",
       "title": "Level Up!",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Achievement Unlocked",
+        "heading": "Here Comes A New Chapter!",
+        "description": "Another year of being absolutely legendary, and every positive adjective I can think of.",
+        "xpLabel": "Birthday XP",
+        "rewards": [
+          "+1 Year",
+          "+100 Birthday XP",
+          "Unlimited Good Wishes and Moments"
+        ]
+      }
     },
     {
       "id": "timeline",
       "title": "How It Started? How It's Gone?",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "How our journey from moots, from brother, from good friend turned to being best friends.",
+        "events": [
+          {
+            "year": "2020",
+            "title": "Twitter Era",
+            "description": "Small baby steps as moots, without knowing what's to come.",
+            "icon": "twitter"
+          },
+          {
+            "year": "2022",
+            "title": "Discord Chapter Unlocked",
+            "description": "A pin request that would be worth everything as time goes by.",
+            "icon": "discord"
+          },
+          {
+            "year": "2023",
+            "title": "Peak Sincerity, Wholesome Moments",
+            "description": "From matching profiles to birthday surprises, quite a year to cherish.",
+            "icon": "friendship"
+          },
+          {
+            "year": "2024",
+            "title": "Brawl Stars Achievements",
+            "description": "A moment to remember, first 1K brawler with the signature skin.",
+            "icon": "trophy"
+          },
+          {
+            "year": "2025",
+            "title": "New Adventures",
+            "description": "A new assassin in town, making its first steps as a rookie.",
+            "icon": "swords"
+          },
+          {
+            "year": "2026",
+            "title": "Birthday Special",
+            "description": "Some memory in the form of a little website.",
+            "icon": "gift"
+          },
+          {
+            "year": "Beyond 2026",
+            "title": "To Be Continued...",
+            "description": "More memories await in any way.",
+            "icon": "infinity"
+          }
+        ]
+      }
     },
     {
       "id": "achievements",

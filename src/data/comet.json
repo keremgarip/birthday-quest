@@ -27,17 +27,70 @@
     {
       "id": "welcome",
       "title": "Sana Tatlı Bir Sürpriz",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Doğum gününe özel",
+        "heading": "İyi ki Doğdun, Comet!",
+        "description": "Sana özel olarak hazırlanmış tatlı bir sürpriz.",
+        "hint": "Bu hediye teslim edilmedi, aksine yazılmış kodlarla geldi.",
+        "dateLabel": "2 Aralık 2026"
+      }
     },
     {
       "id": "level-up",
       "title": "Seviye Atladın!",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Yeni Başarı Açıldı",
+        "heading": "Senin İçin Yeni Bir Macera Başlıyor!",
+        "description": "Harika bir yılı daha geride bıraktın.",
+        "xpLabel": "Doğum Günü XP",
+        "rewards": [
+          "+1 Yaş",
+          "+100 Doğum Günü XP",
+          "Sınırsız Güzel Dilek ve Anı"
+        ]
+      }
     },
     {
       "id": "timeline",
       "title": "Neler Yaşadık?",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Her arkadaşlığın kendi bir hikayesi var.",
+        "events": [
+          {
+            "year": "2021",
+            "title": "Bir Maceranın Başlangıcı",
+            "description": "Bir takipleşmeyle her şeyin başladığı zamanlar.",
+            "icon": "twitter"
+          },
+          {
+            "year": "2021-2022",
+            "title": "Çifte Heyecan, Çifte Sevinç",
+            "description": "Brawl Stars tarafından gelen bir Brawlies ödülü, ve bunu üst üste iki kez bir TÜRK olarak başarmış olman. Ne kadar gurur duysak az. :)",
+            "icon": "trophy"
+          },
+          {
+            "year": "2022 ve 2024",
+            "title": "Beni Beklemeyen Bir Sürpriz",
+            "description": "Tarafından gelen ve sonuna kadar sakladığım, iki doğum günü çizimi. :D",
+            "icon": "art"
+          },
+          {
+            "year": "2026",
+            "title": "İlk Karşılaşmamız & Doğum Günü Sürprizi",
+            "description": "Challengers'ta kısa da olsa sohbetleşmemiz ve doğum günü mesajından biraz daha farklı bir şey.",
+            "icon": "meeting"
+          },
+          {
+            "year": "2026 ve sonrası",
+            "title": "Devamı Gelecek...",
+            "description": "Birçok yeni anıya ve eğlenceli zamanlara!",
+            "icon": "infinity"
+          }
+        ]
+      }
     },
     {
       "id": "achievements",
