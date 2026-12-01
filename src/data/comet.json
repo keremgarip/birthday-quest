@@ -94,7 +94,7 @@
     },
     {
       "id": "achievements",
-      "title": "Başarımlar",
+      "title": "Başarılar",
       "enabled": true,
       "content": {
         "description": "Yıllar içerisinde açılan özel başarılar.",
@@ -183,12 +183,58 @@
     {
       "id": "loot-box",
       "title": "Doğum Günü Ödülleri",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Yeni yaşına özel üç sürpriz ödül burada seni bekliyor.",
+        "counterLabel": "Açılan ödüller",
+        "openLabel": "Açmak için tıkla",
+        "claimedLabel": "Alındı",
+        "completedMessage": "Tüm doğum günü ödülleri alındı!",
+        "hint": "Elmas, kredi veya gerçek para gerektirmiyor, hepsi benden. :D",
+        "rarityLabels":{
+          "rare": "Ender",
+          "mythic": "Gizemli",
+          "legendary": "Efsanevi"
+        },
+        "items": [
+          {
+            "id": "strong-mental",
+            "title": "Daha Güçlü Psikoloji",
+            "description": "Mental olarak biraz zor bir yıldı, daha güçlü olman dileğiyle. Her zaman yanındayım. :)",
+            "icon": "smile",
+            "rarity": "rare"
+          },
+          {
+            "id": "creative-power",
+            "title": "Daha Fazla İlham Gücü",
+            "description": "Daha fazla çizim, daha fazla fikir ve birbirinden güzel çalışmalar için. Buna kesinlikle bir noktada değecek.",
+            "icon": "art",
+            "rarity": "mythic"
+          },
+          {
+            "id": "legendary-year",
+            "title": "Efsanevi Bir Yıl",
+            "description": "Bol mutluluk, başarı ve unutulmayacak anılar içeren bir yıl.",
+            "icon": "crown",
+            "rarity": "legendary"
+          }
+        ]
+      }
     },
     {
       "id": "make-a-wish",
       "title": "Bir Dilek Tut",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Bir Doğum Günü Geleneği",
+        "heading": "Bir Dilek Tut!",
+        "description": "Yeni yaşın için güzel bir dilek tutma zamanı.",
+        "buttonLabel": "Mumları söndür",
+        "completedHeading": "Dileğin Kabul Olsun!",
+        "completedDescription": "Umarım yeni yaşında dilediğin her şey gerçekleşir. Senin her zaman yanındayım, olmaya da devam edeceğim.",
+        "completedLabel": "İyi ki doğdun!",
+        "hint": "Dileğini söyleme, sonra gerçekleşmez falan. xD"
+      }
     },
     {
       "id": "letter",

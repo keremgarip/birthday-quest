@@ -17,6 +17,8 @@ import LevelUp from './LevelUp'
 import Timeline from './Timeline'
 import Achievements from './Achievements'
 import MemoryGallery from './MemoryGallery'
+import LootBox from './LootBox'
+import MakeAWish from './MakeAWish'
 
 const stageComponents = {
   welcome: Welcome,
@@ -24,6 +26,8 @@ const stageComponents = {
   timeline: Timeline,
   achievements: Achievements,
   gallery: MemoryGallery,
+  'loot-box': LootBox,
+  'make-a-wish': MakeAWish,
 }
 
 const stageIcons = {
@@ -38,12 +42,12 @@ const stageIcons = {
   complete: PartyPopper,
 }
 
-function StageRenderer({ stage, data }) {
+function StageRenderer({ stage, data, stageState, onStageStateChange, }) {
   const StageComponent = stageComponents[stage.id]
 
   if(StageComponent) {
     return (
-      <StageComponent stage={stage} data={data}/>
+      <StageComponent stage={stage} data={data} stageState={stageState} onStageStateChange={onStageStateChange}/>
     )
   }
 

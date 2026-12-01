@@ -77,6 +77,15 @@ function QuestExperience({ data }) {
           <StageRenderer
             stage={quest.currentStage}
             data={data}
+            stageState={quest.getStageState(
+              quest.currentStage.id
+            )}
+            onStageStateChange={updates =>
+              quest.updateStageState(
+                quest.currentStage.id,
+                updates
+              )
+            }
           />
 
         </motion.div>

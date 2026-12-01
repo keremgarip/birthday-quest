@@ -3,6 +3,7 @@ import { useState } from "react"
 export function useQuest(stages) {
     const [currentIndex, setCurrentIndex] = useState(0)
     const [attempt, setAttempt] = useState(0)
+    const [stageStates, setStageStates] = useState({})
 
     const activeStages = stages.filter(stage => stage.enabled)
 
@@ -28,9 +29,24 @@ export function useQuest(stages) {
         )
     }
 
+    function getStageState(stageId) {
+        return stageStates[stageId] ?? {}
+    }
+
+    function updateStageState(stageId, updates) {
+        setStageStates(previous => ({
+            ...previous,
+            [stageId]: {
+                ...previous[stageId],
+                ...updates,
+            },
+        }))
+    }
+
     function restart() {
         setCurrentIndex(0)
         setAttempt(previous => previous + 1)
+        setStageStates({})
     }
 
     return {
@@ -42,6 +58,9 @@ export function useQuest(stages) {
         isLast,
         progress,
         attempt,
+        stageStates,
+        getStageState,
+        updateStageState,
         goNext,
         goBack,
         restart,

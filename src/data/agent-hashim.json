@@ -172,7 +172,7 @@
             "image": "/assets/agent-hashim/matching.png"
           },
           {
-            "title":"Birthday Surprise Caught Off-Guard",
+            "title": "Birthday Surprise Caught Off-Guard",
             "date": "2023",
             "description": "A day of misery and awkwardness, replaced it with huge warmth and wholesomeness.",
             "image": "/assets/agent-hashim/agenthashim_birthday.png"
@@ -181,7 +181,7 @@
             "title": "New Assassin On The Block",
             "date": "2025",
             "description": "Hitman adventure began, continued, then halted (at least for now).",
-            "image":"/assets/agent-hashim/hitman-woa.jpeg"
+            "image": "/assets/agent-hashim/hitman-woa.jpeg"
           },
           {
             "title": "The Very First Prestige 2",
@@ -195,12 +195,58 @@
     {
       "id": "loot-box",
       "title": "Birthday Rewards",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "description": "Three exclusive rewards for my beloved bestie.",
+        "counterLabel": "Rewards claimed",
+        "openLabel": "Tap to open",
+        "claimedLabel": "Claimed",
+        "completedMessage": "All birthday rewards claimed!",
+        "hint": "No need for any gem, credit or real money. All is free! :D",
+        "rarityLabels": {
+          "rare": "Rare",
+          "mythic": "Mythic",
+          "legendary": "Legendary"
+        },
+        "items": [
+          {
+            "id": "fedora-piper",
+            "title": "Exclusive Fedora Piper Skin",
+            "description": "Became your literal mascot as you mentioned in Discord. Hope it actually becomes real one day.",
+            "icon": "fedora",
+            "rarity": "rare"
+          },
+          {
+            "id": "wholesome-moments",
+            "title": "Unlimited Wholesomeness",
+            "description": "More laughs, random conversations and unforgettable memories no matter the context.",
+            "icon": "heart",
+            "rarity": "mythic"
+          },
+          {
+            "id": "bestie-pass",
+            "title": "Lifetime Beloved Bestie Pass",
+            "description": "No expiration, no renewal. Always was valid, and it always will.",
+            "icon": "crown",
+            "rarity": "legendary"
+          }
+        ]
+      }
     },
     {
       "id": "make-a-wish",
       "title": "Make a Wish",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Birthday Tradition",
+        "heading": "Make a Wish!",
+        "description": "Take a moment to think of something wonderful for your new year ahead.",
+        "buttonLabel": "Blow the candles",
+        "completedHeading": "Wish Granted!",
+        "completedDescription": "Hoping everything you wished will come true, beloved bestie. You deserve a much greater year ahead.",
+        "completedLabel": "Happy Birthday",
+        "hint": "Don't tell me your wish, because you have mentioned it in Discord several times already. :)"
+      }
     },
     {
       "id": "letter",
