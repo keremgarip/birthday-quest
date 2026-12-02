@@ -2,8 +2,8 @@ import personOne from '../data/agent-hashim.json'
 import personTwo from '../data/comet.json'
 
 const birthdayData = {
-  'agent-hashim': personOne,
-  'comet': personTwo,
+  '4767': personOne,
+  '0421': personTwo,
 }
 
 export function getBirthdayData(personId) {
