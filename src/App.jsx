@@ -8,7 +8,7 @@ function App() {
     <>
       <Routes>
         <Route
-          path="/gift/:personId"
+          path="/view/:personId"
           element={<BirthdayQuest/>}
         />
 

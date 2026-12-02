@@ -10,5 +10,7 @@ export function getThemeStyles(theme) {
     '--quest-border': theme.border,
     '--quest-button-text': theme.buttonText,
     '--quest-glow': theme.glow,
+    '--quest-paper': theme.paper ?? theme.service,
+    '--quest-ink': theme.ink ?? theme.text,
   }
 }

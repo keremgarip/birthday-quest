@@ -14,7 +14,9 @@
     "muted": "#A3A3A3",
     "border": "#49301E",
     "buttonText": "#141414",
-    "glow": "#FF8C00"
+    "glow": "#FF8C00",
+    "paper": "#FFECD7",
+    "ink": "#65452D"
   },
   "navigation": {
     "back": "Back",
@@ -251,12 +253,39 @@
     {
       "id": "letter",
       "title": "A Letter for My Beloved Bestie",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "A Message From Your Beloved Bestie",
+        "description": "Not every gift can fit inside a present.",
+        "button": "Open the Letter",
+        "openedLabel": "Letter opened",
+        "dateLabel": "2 December 2026",
+        "salutation": "Hey beloved bestie,",
+        "paragraphs": [
+          "Well well well, beloved bestie. It's that time again, eh? Your 22nd birthday of your life, and celebrating your 5th birthday in a row alongside me. Surely it doesn't feel like a day for you to celebrate a birthday, but it was rather a birthday to prepare for exams, assignments and your final boss at this hell of a run. I am deeply sorry you are involved in this mess, but it is what it is. Life goes on and on!",
+          "Well nevermind, I don't want to make this moment to feel like a Discord moment where I try to cheer you up at times, so I want to move on from this.",
+          "I hope you liked the little (perhaps) surprise I did, surely it's unexpected for you. Well, as the beloved best bestie of my social media, you deserve this a ton. It is genuinely insane how a single pin request of yours brought us up to this point. To a point where resisting to watch a World Final because I said so. To a point watching that very Brawl Talk, seeing our favorite brawlers skins which would become signature skins soon after. From your moral support due to a disaster in my birthday, towards my surprise for you in a totally unexpected fashion. Definitely a lot of memories to cherish over the years, but you definitely understood what I mean. All these moments I explained in this letter, and in the previous pages you saw, is genuinely awesome moments to remember, forever.",
+          "I have never ever seen anybody else in this social media like you. Thanks to you, I am mentally stronger. I can openly vent my feelings to you without mentioning it in public. I can talk any topic with you, even sometimes the sensitive ones. Even if things were geting heated between us, we are somehow finding ourselves to make the whole chat wholesome. Never saw that anywhere else honestly. I cared so much about you in your difficult times, same the other way around, the times where one of us would become so low to a point to sacrifice sleep. I remember those old days. Sad days, but days to remember.",
+          "Our friendship has been lasted for more than 4 years, and I could write an odyssey for what we have done within these years. Although, I think I did with the appreciation post I did some years ago. Thanks to Allah, I have a literal beloved bestie like you in social media. I know things have been going the other way around recently, but I believe you will pass through these someway, and we will keep writing this odyssey for you in the future.",
+          "My friend for a reason! My brother for a reason! My Pak bestie for a reason! My beloved bestie for a reason! My silent assassin for a reason!",
+          "Here's to more years ahead with you, beloved bestie! Happy birthday!"
+        ],
+        "closing": "With love, best wishes and many more great moments ahead,",
+        "signature": "Your beloved bestie"
+      }
     },
     {
       "id": "complete",
       "title": "Quest Complete!",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Birthday Quest Completed",
+        "description": "You've reached the end of your little birthday adventure made by yours truly, your beloved bestie.",
+        "summaryLabel": "Your birthday adventure",
+        "closing": "Thanks for being my best friend, my beloved bestie.",
+        "finalMessage": "Happy Birthday!",
+        "signature": "Made especially for you, December 2026."
+      }
     }
   ]
 }

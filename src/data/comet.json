@@ -14,7 +14,9 @@
     "muted": "#776E9E",
     "border": "#C5BEEB",
     "buttonText": "#FFFFFF",
-    "glow": "#A78BFA"
+    "glow": "#A78BFA",
+    "paper": "#FFFFFF",
+    "ink": "#51477C"
   },
   "navigation": {
     "back": "Geri",
@@ -164,7 +166,7 @@
             "date": "2022",
             "description": "Bana yaptığın ilk doğum günü çizimi. O zamanlar topluluk beni Jessie main olarak biliyordu, vay be.",
             "image": "/assets/comet/birthdaygift-2022.JPG"
-          }, 
+          },
           {
             "title": "Bir Güzel Sürpriz Daha",
             "date": "2025",
@@ -191,7 +193,7 @@
         "claimedLabel": "Alındı",
         "completedMessage": "Tüm doğum günü ödülleri alındı!",
         "hint": "Elmas, kredi veya gerçek para gerektirmiyor, hepsi benden. :D",
-        "rarityLabels":{
+        "rarityLabels": {
           "rare": "Ender",
           "mythic": "Gizemli",
           "legendary": "Efsanevi"
@@ -239,12 +241,39 @@
     {
       "id": "letter",
       "title": "Kerem Abinden Bir Mektup",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Kerem Abinden Birkaç Kelime",
+        "description": "Bazı hediyeler bir kutuya sığmaz.",
+        "button": "Mektubu aç",
+        "openedLabel": "Mektup açıldı",
+        "dateLabel": "2 Aralık 2026",
+        "salutation": "Sevgili Comet,",
+        "paragraphs": [
+          "Eveeeet! Böyle bir sürpriz olacağını sen de düşünmemiştin, biliyorum. Sanırım bunun perde arkasını biraz açıklama gereği duymak lazım geliyor. Hazır yazılım mühendisi mezunuyum, satırlarca kod yazıyorum. Yazılım projeleriyle kafam meşgulken bu meşguliyeti neden böyle tatlı bir sürprizde kullanmayayım ki diye düşündüm, ve başardığıma inanıyorum. Umarım bu sürprizimden hoşnut olmuşsundur (ki olmamak imkansız bence) :D",
+          "Seninle takipleşmemiz üzerinden 5 seneden fazla geçti. O zaman birbirimiz ile alakalı gram fikrimiz yoktu, şimdi kimler geldi kimler geçti, ikimiz hala sosyal medyadayız, ve bir şekilde kendi yolumuzda büyüdük. Halbuki sen bu büyümenin sinyallerini 2021 yılının son gününde beklenmedik Brawlie kazanmanla verdin, hatta yetmemiş gibi ertesi sene de kazandın, ki bunu senden başka kimse başaramadı. Şunu söyleyeyim, bunları sadece kendin için değil, bizim için, Türkiye BS topluluğu için kazandın.",
+          "Tabi bu günler geride kaldı, büyümemiz devam etti, sen bir yandan ben bir yandan. Kimi zaman biz izledik sen yazdın, çizdin, kimi zaman da öbür şekilde. Hiçbir şekilde çizgini bozmadın, zaman zaman ara verdiğin zamanlar olsa dahi ben bekledim, sağlık sıhhat her şeyden daha önemlidir dedim. Yine de aktif olduğun zamanlar bana yaptığın sürpriz doğum günü çizimleri beni fazlasıyla mutlu etti, hele ki son dakika gönderdiğin Popstar Janet çizimi beni benden aldı.",
+          "Kişiliğin konusunda söylenecek bir şey yok, her ne kadar zamanında hassaslığını dillendirsen de çoğu insana karşı anlayışlı olman, her şeye kibar yaklaşman, zor zamanlarda olan insanların yanında olan, gerektiğinde insanlara gereken cevabı verebilen örnek insanlardan birisisin. İnan ki bunu Hashim'le konuşmalarımızda defalarca kez izah etmişimdir, hala da ederim.",
+          "Halihazırda bunu dillendirmek istemezdim, ancak olmaması gereken sebeplerden dolayı Challengers'taki görüşmemiz fazlasıyla kısa sürdü. Bu yüzden yüz yüze görüşmemiz benim için halen eksik yapboz parçası gibi bir şey. Olsun, illa ki bir gün o yapboz parçasını yerine takacağız.",
+          "Seninle tanıştığım için gerçekten çok memnunum. Bir abin olarak her şekilde senle gerçekten gurur duyuyorum, iyi ki de bir şekilde senle yolumuz kesişmiş. :)",
+          "Doğum günün kutlu olsun, daha da nicelerine!"
+        ],
+        "closing": "En güzel dileklerimle,",
+        "signature": "Kerem Abin"
+      }
     },
     {
       "id": "complete",
       "title": "Görev Tamamlandı!",
-      "enabled": true
+      "enabled": true,
+      "content": {
+        "eyebrow": "Doğum Günü Maceran Tamamlandı",
+        "description": "Kerem abin tarafından yapılan doğum günü macerasının sonuna geldik.",
+        "summaryLabel": "Doğum günü maceran",
+        "closing": "Yeni yaşında her şey gönlünce olsun!",
+        "finalMessage": "İyi ki doğdun!",
+        "signature": "Senin için özel olarak hazırlandı, Aralık 2026."
+      }
     }
   ]
 }
